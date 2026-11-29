@@ -587,10 +587,22 @@
                 <p class="disc text-[#808080] pt-[12px] text-center">12 Woodlands Square, #13-79, Woods Square, Singapore 737715</p>
             </div>
             <div class="w-full overflow-hidden rounded-[20px] border border-[#1C1C1C1A]">
-                <iframe title="Digimarketing office location on Google Maps"
-                    src="https://www.google.com/maps?q=12+Woodlands+Square,+%2313-79,+Woods+Square,+Singapore+737715&amp;output=embed"
-                    class="block w-full h-[320px] md:h-[420px]" style="border:0;" loading="lazy" allowfullscreen
+                <!-- Map loads 2 s after the page has finished loading, so it doesn't slow the page down -->
+                <iframe id="contact-map" title="Digimarketing office location on Google Maps"
+                    data-src="https://www.google.com/maps?q=12+Woodlands+Square,+%2313-79,+Woods+Square,+Singapore+737715&amp;output=embed"
+                    class="block w-full h-[320px] md:h-[420px]" style="border:0;background:#EEF1F5;" allowfullscreen
                     referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <script>
+                    window.addEventListener('load', function () {
+                        setTimeout(function () {
+                            var m = document.getElementById('contact-map');
+                            if (m && !m.src) m.src = m.getAttribute('data-src');
+                        }, 2000);
+                    });
+                </script>
+                <noscript><iframe title="Digimarketing office location on Google Maps"
+                    src="https://www.google.com/maps?q=12+Woodlands+Square,+%2313-79,+Woods+Square,+Singapore+737715&amp;output=embed"
+                    class="block w-full h-[320px] md:h-[420px]" style="border:0;" loading="lazy"></iframe></noscript>
             </div>
         </div>
     </section>
