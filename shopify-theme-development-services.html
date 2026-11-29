@@ -9,14 +9,19 @@
 
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-1002002850">
-    </script>
+    <!-- Loaded 2 s after page start so it does not compete with the page itself.
+         gtag() exists immediately; calls made before then wait in dataLayer. -->
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'AW-1002002850');
+        setTimeout(function () {
+            gtag('js', new Date());
+            gtag('config', 'AW-1002002850');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-1002002850';
+            document.head.appendChild(s);
+        }, 2000);
     </script>
 
 
@@ -96,9 +101,13 @@
                     n.callMethod.apply(n, arguments) : n.queue.push(arguments)
             };
             if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-            n.queue = []; t = b.createElement(e); t.async = !0;
-            t.src = v; s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
+            n.queue = [];
+            // fbevents.js loads 2 s after page start; fbq() calls queue until then
+            setTimeout(function () {
+                t = b.createElement(e); t.async = !0;
+                t.src = v; s = b.getElementsByTagName(e)[0];
+                s.parentNode.insertBefore(t, s)
+            }, 2000);
         }(window, document, 'script',
             'https://connect.facebook.net/en_US/fbevents.js');
         fbq('init', '1975824493178339');
