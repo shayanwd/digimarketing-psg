@@ -5157,3 +5157,108 @@ label {
     .mega-menu .mm-promo { margin: 12px 0 6px; padding: 18px; }
     .mega-menu .mm-promo-title { font-size: 20px; }
 }
+
+/* ===== Site UI additions (Dec 2026) ===== */
+
+/* EDGE Grant announcement bar (replaces the full-screen popup) */
+.edge-bar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    padding: 9px 48px 9px 16px;
+    background: #1C1C1C;
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.45;
+    text-align: center;
+}
+.edge-bar strong { font-weight: 700; }
+.edge-bar .edge-bar-sub { color: #C9C9C9; }
+.edge-bar a { color: #6FD6FF; font-weight: 600; text-decoration: underline; white-space: nowrap; }
+.edge-bar a:hover { color: #FFFFFF; }
+.edge-bar-close {
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #FFFFFF;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+.edge-bar-close:hover, .edge-bar-close:focus-visible { background: rgba(255, 255, 255, 0.12); }
+html.edge-bar-off .edge-bar { display: none; }
+@media (max-width: 767px) {
+    .edge-bar { font-size: 13px; padding: 8px 44px 8px 12px; }
+    .edge-bar .edge-bar-sub { display: none; }
+}
+
+/* Mobile-only first-screen CTAs (home + service heroes) */
+.hero-mobile-cta { display: none; }
+@media (max-width: 767px) {
+    .hero-mobile-cta { display: flex; gap: 10px; width: 100%; margin-top: 16px; }
+    .hero-mobile-cta a {
+        flex: 1 1 0;
+        min-height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 0 12px;
+        border-radius: 12px;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        font-size: 15px;
+        font-weight: 700;
+        text-decoration: none;
+        color: #0E1726;
+    }
+    .hero-mobile-cta .hmc-quote { background: linear-gradient(90deg, #8ED8FF, #4C9BFF); }
+    .hero-mobile-cta .hmc-wa { background: #25D366; }
+    .hero-mobile-cta .hmc-wa img { width: 20px !important; height: 20px !important; }
+}
+
+/* Hero trust badges (Cyber Essentials, EDGE eligible) */
+.serv-platform { flex-wrap: wrap; }
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 80px;
+    padding: 0 14px;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border: 1px solid rgba(22, 22, 22, 0.12);
+    border-radius: 14px;
+    color: #1C1C1C;
+    text-decoration: none;
+}
+.serv-platform .hero-badge img { width: auto !important; max-width: none !important; height: 46px !important; }
+.hero-badge-edge { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; line-height: 1.15; }
+.hero-badge-edge strong { font-size: 16px; font-weight: 700; color: #1C1C1C; }
+.hero-badge-edge span { font-size: 13px; color: #4A4A4A; }
+@media (max-width: 1200px) {
+    .hero-badge { height: 72px; }
+    .serv-platform .hero-badge img { height: 40px !important; }
+}
+@media (max-width: 575px) {
+    .hero-badge { height: 60px; padding: 0 10px; }
+    .serv-platform .hero-badge img { height: 32px !important; }
+    .hero-badge-edge strong { font-size: 14px; }
+    .hero-badge-edge span { font-size: 12px; }
+}
+
+/* Floating WhatsApp button: hidden while a form's submit button is on screen (mobile) */
+.floating-whatsapp { transition: opacity .2s ease, transform .2s ease; }
+.floating-whatsapp.wa-hidden { opacity: 0; transform: translateY(12px); pointer-events: none; }

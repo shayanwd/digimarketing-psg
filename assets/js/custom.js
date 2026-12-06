@@ -632,44 +632,53 @@ function trackPSGModalCTA() {
     }
 }
 
-// Initialize PSG modal functionality
+// EDGE Grant announcement bar (replaced the full-screen popup, Dec 2026).
+// The bar is in the HTML; an inline <head> script hides it before first paint
+// (html.edge-bar-off) when it was dismissed in the last 7 days, so it never shifts the layout.
 document.addEventListener('DOMContentLoaded', function () {
-    // Show modal after 5 seconds, at most once per visitor every 7 days
-    // (a full-screen popup on every page view is an intrusive interstitial for Google on mobile)
-    const PSG_MODAL_KEY = 'psgModalLastShown';
-    const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
-    let lastShown = 0;
-    try { lastShown = Number(localStorage.getItem(PSG_MODAL_KEY)) || 0; } catch (e) { }
-    if (Date.now() - lastShown > WEEK_MS) {
-        setTimeout(() => {
-            showPSGModal();
-            try { localStorage.setItem(PSG_MODAL_KEY, String(Date.now())); } catch (e) { }
-        }, 5000);
-    }
-
-    // Add click event listener for CTA button
-    const psgModalCTA = document.querySelector('.psg-modal-btn-primary');
-    if (psgModalCTA) {
-        psgModalCTA.addEventListener('click', trackPSGModalCTA);
-    }
-
-    // Close modal when clicking outside
-    const psgModal = document.getElementById('psgModal');
-    if (psgModal) {
-        psgModal.addEventListener('click', function (e) {
-            if (e.target === psgModal) {
-                closePSGModal();
+    const bar = document.getElementById('edgeBar');
+    if (!bar) return;
+    const KEY = 'edgeBarDismissed';
+    const close = bar.querySelector('.edge-bar-close');
+    if (close) {
+        close.addEventListener('click', function () {
+            document.documentElement.classList.add('edge-bar-off');
+            try { localStorage.setItem(KEY, String(Date.now())); } catch (e) { }
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'edge_bar_dismiss', { 'event_category': 'engagement' });
             }
         });
     }
-
-    // Close modal on Escape key
-    document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') {
-            closePSGModal();
-        }
-    });
+    const link = bar.querySelector('a');
+    if (link) {
+        link.addEventListener('click', function () {
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'edge_bar_click', { 'event_category': 'conversion' });
+            }
+        });
+    }
 });
+
+// Floating WhatsApp button: on small screens, hide it while a form's submit
+// button or the hero's mobile CTA row is on screen, so it never covers
+// "Send enquiry" / "Subscribe" / "WhatsApp us".
+(function () {
+    const wa = document.querySelector('.floating-whatsapp');
+    if (!wa || !('IntersectionObserver' in window)) return;
+    const buttons = document.querySelectorAll('form button, form [type="submit"], .hero-mobile-cta');
+    if (!buttons.length) return;
+    const visible = new Set();
+    const mq = window.matchMedia('(max-width: 767px)');
+    const update = () => wa.classList.toggle('wa-hidden', mq.matches && visible.size > 0);
+    const io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+            if (e.isIntersecting) visible.add(e.target); else visible.delete(e.target);
+        });
+        update();
+    }, { rootMargin: '0px 0px -10px 0px' });
+    buttons.forEach(function (b) { io.observe(b); });
+    if (mq.addEventListener) mq.addEventListener('change', update);
+})();
 // Services mega-menu (design board 01): keep aria-expanded in sync and
 // turn the four groups into accordions inside the mobile drawer.
 (function () {
