@@ -259,3 +259,54 @@ html.edge-bar-off .edge-bar { display: none; }
 /* Floating WhatsApp button: hidden while a form's submit button is on screen (mobile) */
 .floating-whatsapp { transition: opacity .2s ease, transform .2s ease; }
 .floating-whatsapp.wa-hidden { opacity: 0; transform: translateY(12px); pointer-events: none; }
+
+/* ===== Service page content blocks: process cards + FAQ (Dec 2026) ===== */
+.svc-sec { padding: 120px 0; font-family: 'Plus Jakarta Sans', sans-serif; }
+.svc-sec.white { background: #fff; }
+.svc-sec.light { background: #F5F5F5; }
+.svc-sec.dark { background: #1C1C1C; }
+.svc-head { max-width: 860px; margin: 0 auto 48px; text-align: center; }
+.svc-kicker { display: inline-block; color: #269bf4; font-size: 16px; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 12px; }
+.svc-sec.dark .svc-kicker { color: #6fd6ff; }
+.svc-sec.dark .sec-title { color: #fff; }
+.svc-sec.dark .sec-title .editor { color: #6fd6ff; }
+.svc-intro { margin-top: 16px; font-size: 18px; line-height: 150%; color: #5A5A5A; letter-spacing: -0.3px; }
+.svc-sec.dark .svc-intro, .svc-sec.dark .svc-note { color: #CFCFCF; }
+.svc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.svc-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.svc-card { display: flex; flex-direction: column; gap: 12px; padding: 28px 24px; text-align: left; background: #fff; border: 1px solid #1C1C1C1A; border-radius: 20px; }
+.svc-sec.white .svc-card { background: #F5F5F5; }
+.svc-num { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #1CA5FF; color: #fff; font-size: 16px; font-weight: 600; }
+.svc-card h3 { margin: 0; color: #1C1C1C; font-size: 22px; font-weight: 600; line-height: 125%; letter-spacing: -0.5px; }
+.svc-card p, .svc-card li { color: #5A5A5A; font-size: 16px; line-height: 155%; letter-spacing: -0.2px; }
+.svc-card ul { margin: 0; padding-left: 20px; list-style: disc; }
+.svc-card li { list-style: disc; }
+.svc-card li + li { margin-top: 8px; }
+.svc-card strong, .svc-ans strong, .svc-note strong { color: #1C1C1C; font-weight: 600; }
+.svc-note { max-width: 860px; margin: 40px auto 0; text-align: center; color: #5A5A5A; font-size: 18px; line-height: 150%; }
+.svc-sec.dark .svc-note strong { color: #fff; }
+.svc-cta { display: flex; justify-content: center; margin-top: 32px; }
+.svc-faq { max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+.svc-faq details { background: #F5F5F5; border: 1px solid #1C1C1C1A; border-radius: 16px; }
+.svc-sec.light .svc-faq details { background: #fff; }
+.svc-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px; cursor: pointer; list-style: none; }
+.svc-faq summary::-webkit-details-marker { display: none; }
+.svc-faq summary::after { content: ""; flex-shrink: 0; width: 10px; height: 10px; margin-right: 4px; border-right: 2px solid #1C1C1C; border-bottom: 2px solid #1C1C1C; transform: rotate(45deg); transition: transform .25s; }
+.svc-faq details[open] summary::after { transform: rotate(-135deg); }
+.svc-faq summary h3 { margin: 0; color: #1C1C1C; font-size: 18px; font-weight: 600; line-height: 135%; letter-spacing: -0.3px; }
+.svc-faq summary:focus-visible { outline: 2px solid #1CA5FF; outline-offset: 2px; border-radius: 16px; }
+.svc-ans { margin: 0; padding: 0 24px 24px; color: #5A5A5A; font-size: 16px; line-height: 155%; letter-spacing: -0.2px; }
+.svc-ans a, .svc-card a { color: #269bf4; text-decoration: underline; }
+@media (max-width: 1199px) { .svc-sec { padding: 80px 0; } }
+@media (max-width: 991px) { .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) {
+    .svc-sec { padding: 60px 0; }
+    .svc-head { margin-bottom: 32px; }
+    .svc-grid, .svc-grid.two { grid-template-columns: 1fr; gap: 16px; }
+    .svc-intro, .svc-note { font-size: 16px; }
+    .svc-card { padding: 20px; }
+    .svc-card h3 { font-size: 20px; }
+    .svc-faq summary { padding: 18px 20px; }
+    .svc-faq summary h3 { font-size: 16px; }
+    .svc-ans { padding: 0 20px 20px; }
+}
