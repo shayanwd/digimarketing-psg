@@ -5313,3 +5313,8 @@ html.edge-bar-off .edge-bar { display: none; }
     .svc-faq summary h3 { font-size: 16px; }
     .svc-ans { padding: 0 20px 20px; }
 }
+
+/* Mobile menu: no active dot (it floated beside the link) */
+@media (max-width: 1279px) {
+    .mn-header ul li a.active::after { display: none; }
+}
