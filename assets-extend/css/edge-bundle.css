@@ -5226,7 +5226,7 @@ html.edge-bar-off .edge-bar { display: none; }
     }
     .hero-mobile-cta .hmc-quote { background: linear-gradient(90deg, #8ED8FF, #4C9BFF); }
     .hero-mobile-cta .hmc-wa { background: #25D366; }
-    .hero-mobile-cta .hmc-wa img { width: 20px !important; height: 20px !important; }
+    .hero-mobile-cta .hmc-wa img { width: 20px !important; height: 20px !important; filter: brightness(0) invert(1); }
 }
 
 /* Hero trust badges (Cyber Essentials, EDGE eligible) */
