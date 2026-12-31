@@ -356,3 +356,20 @@ html.edge-bar-off .edge-bar { display: none; }
 main:focus {
   outline: none;
 }
+
+/* Laptop header: every item on one line, at least 24px between logo and "Home" */
+@media (min-width: 1201px) and (max-width: 1439px) {
+    .mn-header { padding-left: 24px; padding-right: 24px; gap: 24px; }
+    .mn-header .logo { flex: 0 1 180px; min-width: 150px; }
+    .mn-header .nav-menu ul.items-center { gap: 16px; }
+    .mn-header .nav-menu > ul > li { width: auto; }
+    .mn-header .nav-menu > ul > li > a { white-space: nowrap; }
+    .header-inner .right-cta .fr-button { padding-left: 14px !important; padding-right: 14px !important; font-size: 14px; gap: 8px; white-space: nowrap; }
+    .header-inner .right-cta .fr-button img { width: 24px; height: 24px; }
+}
+
+@media (min-width: 1201px) and (max-width: 1279px) {
+    .mn-header { padding-left: 18px; padding-right: 18px; }
+    .mn-header .nav-menu ul.items-center { gap: 12px; }
+    .mn-header .nav-menu > ul > li > a { font-size: 14px; }
+}
