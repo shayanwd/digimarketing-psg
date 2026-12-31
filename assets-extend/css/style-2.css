@@ -257,7 +257,8 @@ body {
     max-width: 626px;
 }
 
-.benefits-area h4 {
+.benefits-area h4,
+.benefits-area h3 {
     font-family: Plus Jakarta Sans;
     font-weight: 600;
     font-size: 24px;
@@ -385,7 +386,8 @@ section.bg-\[\#1C1C1C\] .sec-title .editor {
     z-index: -1;
 }
 
-.sec-form form h3 {
+.sec-form form h3,
+.sec-form form p:where(.form-title) {
     font-family: Plus Jakarta Sans;
     font-weight: 600;
     font-size: 24px;
@@ -611,7 +613,7 @@ header .fr-button {
     max-width: 140px;
 }
 
-.about-bottom .for-pr-ex .ex-box h3 {
+.about-bottom .for-pr-ex .ex-box h3:not(:where(.step-title)) {
     font-weight: 500;
     font-size: 60px;
     line-height: 90%;
@@ -1053,7 +1055,8 @@ header .fr-button {
     height: 33px;
 }
 
-.trust-cl h5 {
+.trust-cl h5,
+.trust-cl p:where(.trust-line) {
     font-family: Plus Jakarta Sans;
     font-weight: 400;
     font-size: 16px;

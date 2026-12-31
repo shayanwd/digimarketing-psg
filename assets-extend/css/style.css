@@ -525,7 +525,8 @@ label {
     height: 357px;
 }
 
-.bottom-form-holder .right-info h3 {
+.bottom-form-holder .right-info h3,
+.bottom-form-holder .right-info h2:where(.journey-title) {
     color: #fff;
     font-family: Plus Jakarta Sans;
     font-weight: 600;

@@ -153,7 +153,8 @@
         padding: 35px 20px !important;
     }
 
-    .bottom-form-holder .right-info h3 {
+    .bottom-form-holder .right-info h3,
+.bottom-form-holder .right-info h2:where(.journey-title) {
         font-size: 20px;
         line-height: 120%;
     }
@@ -894,7 +895,8 @@
         padding: 32px;
     }
 
-    .sec-form form h3 {
+    .sec-form form h3,
+.sec-form form p:where(.form-title) {
         font-size: 18px;
     }
 
@@ -1245,7 +1247,8 @@
         grid-template-columns: 1fr;
     }
 
-    .trust-cl h5 {
+    .trust-cl h5,
+.trust-cl p:where(.trust-line) {
         font-size: 14px;
     }
 
@@ -1317,7 +1320,7 @@
         margin-bottom: 20px;
     }
 
-    .about-bottom .for-pr-ex .ex-box h3 {
+    .about-bottom .for-pr-ex .ex-box h3:not(:where(.step-title)) {
         font-size: 26px;
     }
 
