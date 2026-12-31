@@ -373,3 +373,18 @@ main:focus {
     .mn-header .nav-menu ul.items-center { gap: 12px; }
     .mn-header .nav-menu > ul > li > a { font-size: 14px; }
 }
+
+/* Round 2: links inside service blocks, services hub and process grids */
+.svc-note a, .svc-ans a, .svc-card a { color: #0062B8; text-decoration: underline; }
+.svc-sec.dark .svc-note a, .about-sec .svc-note a { color: #6fd6ff; }
+.svc-card h2 { margin: 0; color: #1C1C1C; font-size: 22px; font-weight: 600; line-height: 125%; letter-spacing: -0.5px; }
+.svc-sec .svc-head h1.sec-title { margin: 0; }
+.svc-grid.hub .svc-card.wide { grid-column: span 2; }
+.svc-card ul.cols { columns: 2; column-gap: 32px; }
+.svc-card ul.cols li { break-inside: avoid; margin-bottom: 8px; }
+.svc-card ul.cols li + li { margin-top: 0; }
+.svc-grid.flow { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+p.svc-note + p.svc-note { margin-top: 16px; }
+@media (max-width: 1199px) { .svc-grid.flow { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 991px) { .svc-grid.hub .svc-card.wide { grid-column: span 2; } }
+@media (max-width: 767px) { .svc-grid.flow { grid-template-columns: minmax(0, 1fr); } .svc-grid.hub .svc-card.wide { grid-column: auto; } .svc-card ul.cols { columns: 1; } }
