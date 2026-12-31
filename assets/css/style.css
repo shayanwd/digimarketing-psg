@@ -3139,7 +3139,8 @@ ul.wbg li {
     height: 16px;
 }
 
-.plan-box-seo h3 {
+.plan-box-seo h3,
+.plan-box-seo p:where(.plan-price) {
     font-family: Plus Jakarta Sans;
     font-weight: 600;
     font-size: 32px;
