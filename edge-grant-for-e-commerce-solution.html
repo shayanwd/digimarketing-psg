@@ -505,36 +505,36 @@
                         <div class="field-row">
                             <div class="field-column">
                                 <!-- <label for="firstName">First Name<span style="color:red">*</span></label> -->
-                                <input type="text" placeholder="First Name" required id="firstName">
+                                <input aria-label="First Name" type="text" placeholder="First Name" required id="firstName">
                             </div>
                             <div class="field-column">
                                 <!-- <label for="lastName">Last Name</label> -->
-                                <input type="text" placeholder="Last Name" id="lastName">
+                                <input aria-label="Last Name" type="text" placeholder="Last Name" id="lastName">
                             </div>
                         </div>
 
                         <div class="field-row">
                             <div class="field-column">
                                 <!-- <label for="email">Email<span style="color:red">*</span></label> -->
-                                <input type="text" placeholder="Email" required id="email">
+                                <input aria-label="Email" type="text" placeholder="Email" required id="email">
                             </div>
                             <div class="field-column">
                                 <!-- <label for="phone">Phone Number</label> -->
-                                <input type="text" placeholder="Phone Number" required id="phone">
+                                <input aria-label="Phone Number" type="text" placeholder="Phone Number" required id="phone">
                             </div>
                         </div>
 
                         <div class="field-row">
                             <div class="field-column">
                                 <!-- <label for="website">Website</label> -->
-                                <input type="text" placeholder="Website" id="website">
+                                <input aria-label="Website" type="text" placeholder="Website" id="website">
                             </div>
                         </div>
 
                         <div class="field-row">
                             <div class="field-column">
                                 <!-- <label for="service">Service<span style="color:red">*</span></label> -->
-                                <select name="service" id="service" required>
+                                <select aria-label="Select service" name="service" id="service" required>
                                     <option value="">Select service</option>
                                     <option value="woocommerce-development-basic">WooCommerce Development (Basic)
                                     </option>
@@ -561,7 +561,7 @@
                             </div> -->
                             <div class="field-column">
                                 <!-- <label for="timeline">Timeline</label> -->
-                                <select id="timeline" required>
+                                <select aria-label="Select timeline" id="timeline" required>
                                     <option value="">Select timeline...</option>
                                     <option value="asap">ASAP</option>
                                     <option value="1-2-weeks">1-2 Weeks</option>
@@ -574,7 +574,7 @@
                         <div class="field-row">
                             <div class="field-column">
                                 <!-- <label for="message">Additional Note<span style="color:red">*</span></label> -->
-                                <textarea name="message" id="message" placeholder="Additional Note" required></textarea>
+                                <textarea aria-label="Additional Note" name="message" id="message" placeholder="Additional Note" required></textarea>
                             </div>
                         </div>
 
@@ -1967,7 +1967,7 @@
                 <div class="ft-left flex flex-col gap-[50px] unset" bis_skin_checked="1">
                     <img loading="lazy" decoding="async" class="footer-logo" src="assets/images/Logo1-362.webp" srcset="assets/images/Logo1-362.webp 1x, assets/images/Logo1-724.webp 2x" width="362" height="61" alt="Digimarketing logo">
                     <form action="" class="bg-[#FFFFFF] w-full flex items-center gap-[20px]">
-                        <input type="email" class="w-full" placeholder="Enter your email..." required="">
+                        <input aria-label="Enter your email" type="email" class="w-full" placeholder="Enter your email..." required="">
                         <button class="fr-button">Subscribe</button>
                     </form>
 
@@ -2123,31 +2123,31 @@
                 <form id="fundingForm" class="modal-form">
                     <div class="form-row">
                         <div class="form-group">
-                            <input type="text" placeholder="First Name" required id="modalFirstName">
+                            <input aria-label="First Name" type="text" placeholder="First Name" required id="modalFirstName">
                         </div>
                         <div class="form-group">
-                            <input type="text" placeholder="Last Name" id="modalLastName">
+                            <input aria-label="Last Name" type="text" placeholder="Last Name" id="modalLastName">
                         </div>
                     </div>
 
                     <div class="form-row">
                         <div class="form-group">
-                            <input type="email" placeholder="Email Address" required id="modalEmail">
+                            <input aria-label="Email Address" type="email" placeholder="Email Address" required id="modalEmail">
                         </div>
                         <div class="form-group">
-                            <input type="tel" placeholder="Phone Number" required id="modalPhone">
+                            <input aria-label="Phone Number" type="tel" placeholder="Phone Number" required id="modalPhone">
                         </div>
                     </div>
 
 
                     <div class="form-group">
-                        <input type="url" placeholder="Website (optional)" id="modalWebsite">
+                        <input aria-label="Website (optional)" type="url" placeholder="Website (optional)" id="modalWebsite">
                     </div>
 
 
                     <div class="form-row">
                         <div class="form-group">
-                            <select id="modalService" required>
+                            <select aria-label="Select Service" id="modalService" required>
                                 <option value="">Select Service</option>
                                 <option value="woocommerce-development-basic">WooCommerce Development (Basic)</option>
                                 <option value="woocommerce-development-standard">WooCommerce Development (Standard)
@@ -2159,7 +2159,7 @@
                         </div>
 
                         <div class="form-group">
-                            <select id="modalTimeline" required>
+                            <select aria-label="Select Timeline" id="modalTimeline" required>
                                 <option value="">Select Timeline</option>
                                 <option value="asap">ASAP</option>
                                 <option value="1-2-weeks">1-2 Weeks</option>
@@ -2171,7 +2171,7 @@
 
                     <div class="form-row">
                         <div class="form-group">
-                            <textarea id="modalMessage"
+                            <textarea aria-label="Tell us about your project and funding requirements" id="modalMessage"
                                 placeholder="Tell us about your project and funding requirements..."
                                 required></textarea>
                         </div>
