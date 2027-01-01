@@ -470,3 +470,8 @@ p.svc-note + p.svc-note { margin-top: 16px; }
 .svc-table .no { color: #9AA3AD; }
 @media (max-width: 767px) { .svc-table .price { font-size: 22px; } .svc-table .for { display: none; } }
 @media (max-width: 767px) { .svc-table thead .fr-button { white-space: nowrap; padding: 10px 8px; gap: 4px; font-size: 13px; } }
+
+/* Speed: decorative backgrounds below the first screen load when they come near (class set by the small script in <head>) */
+html.lazybg :is(.about-sec, .work-sec, .faqs-sec):not(.bg-in):not(main > :first-child)::before,
+html.lazybg :is(.about-sec, .work-sec, .faqs-sec):not(.bg-in):not(main > :first-child)::after { background-image: none !important; }
+html.lazybg :is(.subs-inner, .appoint-sec):not(.bg-in) { background-image: none !important; background-color: #2f52c9; }

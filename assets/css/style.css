@@ -4,10 +4,7 @@
     font-display: swap;
 }
 
-.wow {
-    visibility: hidden;
-    /* hidden by default */
-}
+/* .wow is not hidden here: wow.js hides and shows it itself, so content stays visible if the script fails */
 
 * {
     margin: 0;
