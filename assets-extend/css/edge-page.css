@@ -1718,10 +1718,7 @@ ul.wbg li {
     font-display: swap;
 }
 
-.wow {
-    visibility: hidden;
-    /* hidden by default */
-}
+/* .wow stays visible if wow.js fails */
 
 * {
     margin: 0;
