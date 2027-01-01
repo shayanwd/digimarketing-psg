@@ -5484,6 +5484,13 @@ html.lazybg :is(.about-sec, .work-sec, .faqs-sec):not(.bg-in):not(main > :first-
 html.lazybg :is(.about-sec, .work-sec, .faqs-sec):not(.bg-in):not(main > :first-child)::after { background-image: none !important; }
 html.lazybg :is(.subs-inner, .appoint-sec):not(.bg-in) { background-image: none !important; background-color: #2f52c9; }
 
+/* Tap targets at least 24px high on phones. Padding on inline links does not move the layout. */
+@media (max-width: 767px) {
+    li > a:not([class]), .svc-note a, .svc-ans a, .svc-card p > a, .edge-bar a, p > a:not([class]), p.disc a.underline { padding-top: 3px; padding-bottom: 3px; }
+    a.inline-block.transition-all, a.jk.font-semibold.underline { min-height: 24px; }
+    .mn-header .hamburger-menu { min-height: 24px; min-width: 24px; }
+}
+
 
 /* ===== assets/css/tailwind.css ===== */
 /* Static build of the Tailwind CSS v3.4.17 utilities this site uses.
