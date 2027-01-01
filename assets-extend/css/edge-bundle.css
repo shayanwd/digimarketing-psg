@@ -1,6 +1,4 @@
-/* edge-bundle.css: the EDGE and PSG pages' stylesheets joined in their original <head> order to save requests.
-   Sources (edit those, then rebuild this file the same way): assets-extend/css/style.css, assets-extend/css/style-2.css, assets-extend/css/responsive.css, assets/css/mega-menu.css */
-
+/* Built by build_css.py: do not edit. Source files are marked below, in order. */
 /* ===== assets-extend/css/style.css ===== */
 .pr-bottom .pr-box,
 .wk-bottom .wk-box {
