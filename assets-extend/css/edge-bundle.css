@@ -5793,3 +5793,12 @@ html.lazybg :is(.subs-inner, .appoint-sec):not(.bg-in) { background-image: none 
   .svc-grid.sx-steps:not(.sx-down) > .svc-card:nth-child(3):nth-last-child(4)::before { display: none; }
 }
 @media (max-width: 599px) { .svc-sec.sx-sec.lk-sec .svc-head { margin-bottom: 24px; } }
+
+/* design pass 3 */
+.lk-grant .fr-button { margin-top: 24px; line-height: 1.3; }
+#eligibility .wcu-card:first-child { align-self: start; }
+@media (min-width: 1024px) {
+  #process .for-pr-ex { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  #process .for-pr-ex > * { grid-column: span 2; }
+  #process .for-pr-ex > :nth-child(7) { grid-column: 2 / span 2; }
+}
