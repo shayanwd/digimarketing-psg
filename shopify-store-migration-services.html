@@ -77,7 +77,7 @@
     <link rel="preload" href="assets/fonts/EditorsNote-MediumItalic.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Load section backgrounds only when near the screen -->
     <script>(function(d){if(!('IntersectionObserver' in window))return;d.documentElement.classList.add('lazybg');d.addEventListener('DOMContentLoaded',function(){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('bg-in');o.unobserve(e.target);}});},{rootMargin:'400px'});d.querySelectorAll('.about-sec,.work-sec,.faqs-sec,.subs-inner,.appoint-sec').forEach(function(x){o.observe(x);});});})(document);</script>
-    <link rel="stylesheet" href="assets/css/site-bundle.css?v=20270103">
+    <link rel="stylesheet" href="assets/css/site-bundle.css?v=20270104">
     <!-- Animate.css -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" media="print" onload="this.media='all'" />
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" media="print" onload="this.media='all'">
@@ -1008,12 +1008,16 @@
         </div>
     </section>
 
-    <section class="svc-sec light">
+    <section class="svc-sec lk-sec light">
         <div class="my-container">
             <div class="svc-head">
-                <h2 class="sec-title">Related <span class="editor">Reading</span></h2>
+                <h2 class="sec-title">Related services and <span class="editor">guides</span></h2>
             </div>
-            <p class="svc-note">Related: <a href="/blog/shopify-vs-shopline-singapore/">Shopify vs Shopline</a>, <a href="/shopify-speed-optimization-services">Shopify speed optimization</a> and <a href="/woocommerce-services">WooCommerce development</a>.</p>
+            <ul class="lk-cards">
+                <li><a class="lk-card guide" href="/blog/shopify-vs-shopline-singapore/"><span class="lk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1v13c3-1 6-.5 8 1 2-1.5 5-2 8-1V5c-3-1-6-.5-8 1zM12 6v13"/></svg></span><span class="lk-text"><span class="lk-tag">Guide</span><br><span class="lk-title">Shopify vs Shopline in Singapore</span><span class="lk-desc">Compare the two in Singapore</span></span><span class="lk-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                <li><a class="lk-card" href="/shopify-speed-optimization-services"><span class="lk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M3 6l1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2"/></svg></span><span class="lk-text"><span class="lk-title">Shopify speed optimization</span><span class="lk-desc">Core Web Vitals</span></span><span class="lk-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                <li><a class="lk-card" href="/woocommerce-services"><span class="lk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0M5 12v8h14v-8M10 20v-5h4v5"/></svg></span><span class="lk-text"><span class="lk-title">WooCommerce development</span><span class="lk-desc">Online stores on WordPress</span></span><span class="lk-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+            </ul>
         </div>
     </section>
 

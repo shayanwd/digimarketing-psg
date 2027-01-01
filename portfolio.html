@@ -92,7 +92,7 @@
     <link rel="preload" as="image" href="assets/images/prtf-01_converted.webp">
     <!-- Load section backgrounds only when near the screen -->
     <script>(function(d){if(!('IntersectionObserver' in window))return;d.documentElement.classList.add('lazybg');d.addEventListener('DOMContentLoaded',function(){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('bg-in');o.unobserve(e.target);}});},{rootMargin:'400px'});d.querySelectorAll('.about-sec,.work-sec,.faqs-sec,.subs-inner,.appoint-sec').forEach(function(x){o.observe(x);});});})(document);</script>
-    <link rel="stylesheet" href="assets/css/site-bundle.css?v=20270103">
+    <link rel="stylesheet" href="assets/css/site-bundle.css?v=20270104">
     <!-- Animate.css -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" media="print" onload="this.media='all'" />
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" media="print" onload="this.media='all'">
@@ -699,13 +699,17 @@
 
 
 
-    <section class="svc-sec light">
+    <section class="svc-sec lk-sec light">
         <div class="my-container">
             <div class="svc-head">
-                <h2 class="sec-title">Related <span class="editor">Reading</span></h2>
+                <h2 class="sec-title">Related <span class="editor">services</span></h2>
             </div>
-            <p class="svc-note">What we do: <a href="/wordpress-services">WordPress development</a>, <a href="/shopify-web-design-services">Shopify store design</a> and <a href="/website-design">website design</a>.</p>
-            <p class="svc-note">Want your current site rebuilt? See <a href="/website-redesign">website redesign</a>.</p>
+            <ul class="lk-cards">
+                <li><a class="lk-card" href="/wordpress-services"><span class="lk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 13h6M7 16h9"/></svg></span><span class="lk-text"><span class="lk-title">WordPress development</span><span class="lk-desc">Sites you can edit yourself</span></span><span class="lk-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                <li><a class="lk-card" href="/shopify-web-design-services"><span class="lk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg></span><span class="lk-text"><span class="lk-title">Shopify store design</span><span class="lk-desc">Store design that converts</span></span><span class="lk-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                <li><a class="lk-card" href="/website-design"><span class="lk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span class="lk-text"><span class="lk-title">Website design</span><span class="lk-desc">Custom business websites</span></span><span class="lk-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                <li><a class="lk-card" href="/website-redesign"><span class="lk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span class="lk-text"><span class="lk-title">Website redesign</span><span class="lk-desc">Improve an old or slow site</span></span><span class="lk-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+            </ul>
         </div>
     </section>
 
