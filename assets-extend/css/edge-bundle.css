@@ -5632,3 +5632,164 @@ html.lazybg :is(.subs-inner, .appoint-sec):not(.bg-in) { background-image: none 
 .lk-more { margin-top: 40px; }
 .lk-more .lk-label { max-width: 960px; margin-left: auto; margin-right: auto; }
 @media (max-width: 599px) { .lk-sec .svc-head { margin-bottom: 24px; } .lk-more { margin-top: 28px; } }
+
+/* Section designs (.sx-). Load after site-bundle.css and the link block CSS (lk.css). */
+.svc-sec.sx-sec { padding: 72px 0; }
+.sx-sec .svc-head { margin-bottom: 36px; }
+.sx-ico { display: flex; flex: none; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: #E3F3FF; color: #0062B8; }
+.sx-ico svg { width: 24px; height: 24px; }
+.sx-ico.solid { background: #0078D7; color: #fff; }
+
+/* A. Feature cards: two highlights, six small */
+.svc-grid.sx-bento { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 20px; }
+.sx-bento > .svc-card { grid-column: span 4; gap: 10px; padding: 24px; }
+.sx-bento > .svc-card .sx-ico { margin-bottom: 6px; }
+.sx-bento > .svc-card h3 { font-size: 20px; }
+.sx-bento > .svc-card.sx-big { grid-column: span 6; order: -1; display: grid; grid-template-columns: minmax(0, 1fr) 190px; grid-template-rows: auto auto 1fr; column-gap: 20px; align-content: start; padding: 28px; border-color: #CBE6FC; background: linear-gradient(150deg, #FFFFFF 30%, #E3F3FF); }
+.svc-sec.white .sx-bento > .svc-card.sx-big { background: linear-gradient(150deg, #F4FAFF 30%, #DCEEFF); }
+.sx-big > .sx-ico, .sx-big > h3, .sx-big > p { grid-column: 1; }
+.sx-big > h3 { font-size: 24px; }
+.sx-art { grid-column: 2; grid-row: 1 / span 3; align-self: center; width: 190px; height: auto; }
+
+/* B. Process steps. Add sx-steps to .svc-grid: one line for 5 or 6 steps, no empty hole. */
+.svc-grid.sx-steps { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 16px; }
+.sx-steps > .svc-card, .svc-sec.white .sx-steps > .svc-card { position: relative; align-items: center; gap: 10px; padding: 0; border: 0; background: none; text-align: center; }
+.sx-steps > .svc-card::before { content: ""; position: absolute; top: 25px; left: calc(50% + 34px); width: calc(100% - 52px); height: 2px; border-radius: 2px; background: linear-gradient(90deg, #269bf4, #9AD2FB); }
+.sx-steps > .svc-card:last-child::before { display: none; }
+.sx-steps .svc-num { flex: none; width: 52px; height: 52px; margin-bottom: 8px; background: #0078D7; font-size: 19px; box-shadow: 0 0 0 7px #E3F3FF; }
+.sx-steps > .svc-card h3 { font-size: 19px; }
+.sx-steps > .svc-card p { margin: 0; font-size: 15px; line-height: 150%; }
+.svc-sec.dark .sx-steps > .svc-card h3 { color: #fff; }
+.svc-sec.dark .sx-steps > .svc-card p { color: #CFCFCF; }
+.svc-sec.dark .sx-steps .svc-num { box-shadow: 0 0 0 7px #14324A; }
+
+/* B2. Vertical line for long step texts (add "sx-steps sx-down"), and for all steps under 992px */
+.svc-grid.sx-steps.sx-down { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); max-width: 900px; margin: 0 auto; gap: 14px; }
+.sx-down > .svc-card, .svc-sec.white .sx-down > .svc-card, .svc-sec.light .sx-down > .svc-card { display: grid; grid-template-columns: 52px minmax(0, 1fr); column-gap: 24px; row-gap: 6px; align-items: start; align-content: start; text-align: left; }
+.sx-down > .svc-card .svc-num { grid-column: 1; grid-row: 1 / span 3; margin: 0; }
+.sx-down > .svc-card h3, .sx-down > .svc-card p, .sx-down > .svc-card ul { grid-column: 2; }
+.sx-down > .svc-card h3 { padding-top: 12px; }
+.sx-down > .svc-card p:last-child { padding-bottom: 20px; }
+.sx-down > .svc-card::before { top: 62px; bottom: -6px; left: 25px; width: 2px; height: auto; background: linear-gradient(#269bf4, #9AD2FB); }
+
+/* B3. Dark "protect" variant with shield, for the first of two step sections */
+.sx-guard { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 64px; align-items: start; }
+.sx-shield { position: sticky; top: 120px; padding: 40px 24px; border-radius: 24px; text-align: center; background: radial-gradient(70% 70% at 50% 35%, rgba(0, 120, 215, .45), transparent 70%), #030D14; border: 1px solid #6FD6FF30; }
+.sx-shield svg { display: block; width: 190px; height: auto; margin: 0 auto; }
+.sx-guard .svc-grid.sx-steps.sx-down { max-width: none; margin: 0; gap: 10px; }
+
+/* C. Comparison table */
+.svc-table-wrap.sx-compare { max-width: 1100px; border-radius: 24px; box-shadow: 0 24px 48px -32px rgba(0, 62, 120, .35); }
+.sx-compare .svc-table.text { font-size: 16px; }
+.sx-compare .svc-table thead th, .sx-compare .svc-table thead td { padding: 24px 20px 20px; background: #F4FAFF; border-bottom: 2px solid #269bf4; font-size: 19px; }
+.sx-compare .svc-table thead th .sx-ico { margin-bottom: 12px; }
+.sx-compare .svc-table tbody th, .sx-compare .svc-table tbody td { padding: 18px 20px; }
+.sx-compare .svc-table tbody th { background: #F7F9FC; color: #004A8C; }
+.sx-compare .svc-table tbody tr:hover td { background: #F4FAFF; }
+.sx-compare .svc-table tr:last-child > * { border-bottom: 0; }
+
+/* C2. Keep / change panels */
+.sx-two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1040px; margin: 0 auto; }
+.sx-panel { padding: 32px; border-radius: 24px; background: #F5F5F5; border: 1px solid #1C1C1C1A; }
+.sx-panel.change { background: linear-gradient(160deg, #F4FAFF, #E3F3FF); border-color: #CBE6FC; }
+.sx-panel h3 { display: flex; align-items: center; gap: 14px; margin: 0 0 12px; font-size: 24px; font-weight: 600; color: #1C1C1C; }
+.sx-panel ul { margin: 0; padding: 0; list-style: none; }
+.sx-panel li { list-style: none; position: relative; margin: 0; padding: 14px 0 14px 28px; border-top: 1px solid #1C1C1C14; font-size: 17px; line-height: 145%; color: #2B2B2B; }
+.sx-panel li::before { content: ""; position: absolute; left: 2px; top: 21px; width: 10px; height: 10px; border-radius: 3px; background: #0078D7; }
+
+/* D. Signs / checklists as icon tiles */
+.sx-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 1200px; margin: 0 auto; padding: 0; list-style: none; }
+.sx-tiles > li { display: flex; align-items: center; gap: 16px; margin: 0; padding: 20px; list-style: none; background: #fff; border: 1px solid #1C1C1C1A; border-radius: 20px; font-size: 16px; font-weight: 600; line-height: 145%; color: #1C1C1C; text-align: left; }
+.svc-sec.white .sx-tiles > li { background: #F5F5F5; }
+
+/* D2. "Which service do you need?": one card per question */
+.sx-which { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 1200px; margin: 0 auto; }
+.sx-q { display: flex; gap: 18px; padding: 24px; background: #F5F5F5; border: 1px solid #1C1C1C1A; border-radius: 20px; }
+.sx-q p { margin: 0; color: #4A4A4A; font-size: 16px; line-height: 160%; }
+.sx-q p strong { display: block; margin-bottom: 6px; color: #1C1C1C; font-size: 19px; line-height: 135%; }
+/* links stay inside the sentence; the padding makes the tap area 44px without moving lines */
+.sx-q a { padding: 13px 0; color: #0062B8; font-weight: 700; text-decoration: underline; text-decoration-color: #9AD2FB; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.sx-q a:hover { text-decoration-color: #0062B8; }
+.sx-q a:focus-visible { outline: 3px solid #0062B8; outline-offset: 2px; border-radius: 4px; padding: 2px 0; }
+.sx-q p { line-height: 200% !important; }
+.sx-q p strong { margin-bottom: 2px !important; }
+.sx-q.sx-wide { grid-column: 1 / -1; }
+
+/* E. Existing compact grids: CSS only, no HTML change. Last row is centred. */
+.svc-grid.compact { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+.svc-grid.compact > .svc-card { flex: 0 1 calc((100% - 32px) / 3); gap: 16px; padding: 22px; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.svc-grid.compact.two > .svc-card { flex-basis: calc((100% - 16px) / 2); }
+.svc-grid.compact > .svc-card > div { min-width: 0; }
+.svc-grid.compact > .svc-card:hover { border-color: #269bf4; box-shadow: 0 14px 30px -18px rgba(0, 98, 184, .45); transform: translateY(-2px); }
+.svc-grid.compact .svc-num { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 12px; background: #0078D7; color: #fff; font-size: 16px; }
+.svc-grid.compact .svc-ico { box-sizing: border-box; flex: 0 0 48px; width: 48px; height: 48px; padding: 10px; border-radius: 14px; background: #E3F3FF; }
+.svc-grid.compact h3 { margin-top: 10px; }
+
+/* F. Backgrounds */
+.svc-sec.sx-dark-work { background: radial-gradient(50% 60% at 100% 0%, rgba(0, 120, 215, .28), transparent 70%), #030D14; }
+.svc-sec.sx-dark-work .sec-title { color: #fff; }
+.svc-sec.sx-dark-work .sec-title .editor { color: #6FD6FF; }
+
+@media (max-width: 1199px) { .sx-bento > .svc-card.sx-big { grid-template-columns: minmax(0, 1fr); } .sx-big > .sx-art { display: none; } }
+@media (max-width: 991px) {
+  .sx-bento > .svc-card, .sx-bento > .svc-card.sx-big { grid-column: span 6; }
+  .svc-grid.sx-steps { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); gap: 8px; max-width: 640px; margin: 0 auto; }
+  .sx-steps > .svc-card, .svc-sec.white .sx-steps > .svc-card { display: grid; grid-template-columns: 52px minmax(0, 1fr); column-gap: 20px; row-gap: 4px; align-items: start; align-content: start; text-align: left; }
+  .sx-steps > .svc-card .svc-num { grid-column: 1; grid-row: 1 / span 3; margin: 0; }
+  .sx-steps > .svc-card h3, .sx-steps > .svc-card p { grid-column: 2; }
+  .sx-steps > .svc-card h3 { padding-top: 13px; }
+  .sx-steps > .svc-card p:last-child { padding-bottom: 18px; }
+  .sx-steps > .svc-card::before { top: 60px; bottom: -4px; left: 25px; width: 2px; height: auto; }
+  .sx-guard { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .sx-shield { position: static; padding: 20px; }
+  .sx-shield svg { width: 110px; }
+  .sx-tiles { grid-template-columns: 1fr 1fr; }
+  .sx-which { grid-template-columns: 1fr; }
+  .svc-grid.compact > .svc-card { flex-basis: calc((100% - 16px) / 2); }
+}
+@media (max-width: 767px) {
+  .svc-sec.sx-sec { padding: 44px 0; }
+  .sx-sec .svc-head { margin-bottom: 24px; }
+  .svc-grid.sx-bento { gap: 10px; }
+  .sx-bento > .svc-card, .sx-bento > .svc-card.sx-big { grid-column: 1 / -1; display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; row-gap: 4px; align-content: start; padding: 16px; }
+  .sx-bento > .svc-card .sx-ico { grid-column: 1; grid-row: 1 / span 2; width: 40px; height: 40px; margin: 0; border-radius: 12px; }
+  .sx-bento > .svc-card h3, .sx-bento > .svc-card p { grid-column: 2; }
+  .sx-bento > .svc-card h3 { font-size: 18px; }
+  .sx-bento > .svc-card p { font-size: 15px; }
+  .sx-two { grid-template-columns: 1fr; gap: 12px; }
+  .sx-panel { padding: 20px; border-radius: 20px; }
+  .sx-panel h3 { font-size: 20px; }
+  .sx-panel li { font-size: 15px; padding: 11px 0 11px 24px; }
+  .sx-panel li::before { top: 17px; }
+  .sx-compare .svc-table.text { font-size: 14px; }
+  .sx-compare .svc-table thead th, .sx-compare .svc-table thead td, .sx-compare .svc-table tbody th, .sx-compare .svc-table tbody td { padding: 12px 10px; }
+  .sx-compare .svc-table thead th { font-size: 15px; }
+  .sx-tiles { grid-template-columns: 1fr; gap: 10px; }
+  .sx-tiles > li { padding: 14px; gap: 14px; border-radius: 16px; font-size: 15px; }
+  .sx-tiles .sx-ico { width: 40px; height: 40px; border-radius: 12px; }
+  .sx-q { padding: 18px; gap: 0; }
+  .sx-q > .sx-ico { display: none; }
+  .svc-grid.compact { gap: 10px; }
+  .svc-grid.compact > .svc-card, .svc-grid.compact.two > .svc-card { flex-basis: 100%; padding: 16px; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .svc-grid.compact > .svc-card { transition: none; } .svc-grid.compact > .svc-card:hover { transform: none; } }
+
+/* A2. Four feature cards with lists (add sx-four next to "two") */
+.sx-four > .svc-card .sx-ico { margin-bottom: 4px; }
+.sx-four > .svc-card li::marker { color: #0078D7; }
+.svc-sec.white .sx-four > .svc-card:nth-child(-n+2) { background: linear-gradient(160deg, #F4FAFF, #E3F3FF); border-color: #CBE6FC; }
+
+/* lead's corrections */
+.svc-sec.sx-sec.lk-sec .svc-head { margin-bottom: 32px; }
+.sx-steps > .svc-card h3 { font-size: 18px; }
+.sx-steps > .svc-card p { font-size: 15px; }
+.svc-grid.compact .svc-ico { padding: 0; border-radius: 0; background: none; }
+@media (min-width: 992px) {
+  .sx-guard { align-items: stretch; }
+  .sx-shield { position: static; display: flex; align-items: center; justify-content: center; }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .svc-grid.sx-steps:not(.sx-down):has(> :nth-child(6)) { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 32px; }
+  .svc-grid.sx-steps:not(.sx-down) > .svc-card:nth-child(3):nth-last-child(4)::before { display: none; }
+}
+@media (max-width: 599px) { .svc-sec.sx-sec.lk-sec .svc-head { margin-bottom: 24px; } }
