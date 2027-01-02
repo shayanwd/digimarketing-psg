@@ -5883,6 +5883,11 @@ html.lazybg :is(.subs-inner, .appoint-sec):not(.bg-in) { background-image: none 
   #process .for-pr-ex > :nth-child(7) { grid-column: 2 / span 2; }
 }
 
+/* About hero stats: dark text, so both tiles pass 4.5:1 */
+.abtc-img .abtc-stat { color: #0b1020; font-weight: 600; white-space: nowrap; gap: 2cqw; }
+.abtc-img .abtc-stat strong { color: #0b1020; -webkit-text-stroke: 0; }
+.abtc-img .abtc-stat strong span { color: #0b1020; }
+
 
 /* ===== assets/css/tailwind.css ===== */
 /* Static build of the Tailwind CSS v3.4.17 utilities this site uses.
